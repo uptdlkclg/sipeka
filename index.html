@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#f4f6f8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>SIPEKA</title>
+  <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/016/716/181/large_2x/website-3d-icon-png.png" type="image/x-icon">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #ffffff;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      height: 100dvh;
+      overflow: hidden;
+    }
+    .iframe-container {
+      position: relative;
+      flex: 1 1 auto;
+      width: 100%;
+      min-height: 0;
+      overflow: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      min-height: 100%;
+      border: 0;
+    }
+    .loader {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      font-size: clamp(0.95rem, 3.5vw, 1.15rem);
+      color: #555;
+      background-color: #ffffff;
+      z-index: 10;
+      text-align: center;
+    }
+    footer {
+      flex-shrink: 0;
+      padding: 8px 14px calc(8px + env(safe-area-inset-bottom));
+      background-color: #f4f6f8;
+      border-top: 1px solid #e0e4e8;
+      color: #555;
+      font-size: clamp(0.75rem, 3vw, 0.85rem);
+      line-height: 1.4;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="iframe-container">
+    <div class="loader" id="loader">Loading app...</div>
+    <iframe
+      src="https://script.google.com/macros/s/AKfycbzBEx13ZZwjm4X1_HfGfIJq_8HcX5iN2s2idm2Icd_mHgO2yMrNElMUjcsgcE3xI-XDww/exec"
+      title="SIPEKA DISNAKER CILEGON"
+      allow="fullscreen"
+      allowfullscreen
+      onload="document.getElementById('loader').style.display='none';">
+    </iframe>
+  </div>
+
+  <footer>
+    &copy; 2027 SIPEKA - Disnaker Kota Cilegon
+  </footer>
+</body>
+</html>
